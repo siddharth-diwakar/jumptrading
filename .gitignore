@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# uv / venv
+.venv/
+.python-version
+
+# SQLite DB + WAL/SHM sidecars
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+probcup/data/probcup.db*
+
+# Data caches (raw scrapes can be large; commit only schema + small reference)
+probcup/data/raw/*
+!probcup/data/raw/.gitkeep
+probcup/data/processed/*
+!probcup/data/processed/.gitkeep
+
+# Notebooks: keep but strip output (or rely on jupytext later)
+probcup/notebooks/*.ipynb_checkpoints/
+
+# Secrets (none needed for manual submission, but keep for any future API keys)
+.env
+.env.*
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
